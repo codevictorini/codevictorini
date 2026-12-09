@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="./banner.png" alt="Victorini's Work" width="550" />
+  <img src="./banner.png" alt="Victorini's Work" width="700" />
 </p>
 
-<h1 align="center">Victorini</h1>
+<h1 align="center">Hi, I'm Victorini</h1>
 
 <p align="center">
-  JavaScript &amp; HTML · web stuff and browser tools
+  JavaScript &amp; HTML Developer · Web &amp; Browser Tools
 </p>
 
 <p align="center">
@@ -22,20 +22,18 @@
 
 ---
 
-I make web pages and small browser tools, mostly with JavaScript and HTML. Some of it is just me messing around, some of it I actually use.
+## About
 
-### Projects
+I build web pages, browser scripts, and small tools mostly in JavaScript and HTML. Some are experiments, some are things I actually use myself.
 
-- **[Samurai Ad Blocker](https://github.com/codevictorini/Samurai-ad-blocker)** — an ad blocker. [Live](https://codevictorini.github.io/Samurai-ad-blocker/).
-- **[Portfolio](https://github.com/codevictorini/portfolio)** — my site. [Live](https://codevictorini.github.io/portfolio/).
-- **[Smartschool-Mod](https://github.com/codevictorini/Smartschool-Mod)** — a mod for Smartschool.
-- **[Smartschool-puntenklikker](https://github.com/codevictorini/Smartschool-puntenklikker)** — clicks through Smartschool points for you.
-- **[yalsifyweb](https://github.com/codevictorini/yalsifyweb)** — a JS web project.
+## Projects
 
-### Elsewhere
+* **[Samurai Ad Blocker](https://codevictorini.github.io/Samurai-ad-blocker/)** — Ad blocker project ([repo](https://github.com/codevictorini/Samurai-ad-blocker)).
+* **[Portfolio](https://codevictorini.github.io/portfolio/)** — My portfolio site ([repo](https://github.com/codevictorini/portfolio)).
+* **[yalsifyweb](https://github.com/codevictorini/yalsifyweb)** — JavaScript web project.
+* **[Smartschool-Mod](https://github.com/codevictorini/Smartschool-Mod)** — Mod/script for Smartschool.
+* **[Smartschool-puntenklikker](https://github.com/codevictorini/Smartschool-puntenklikker)** — Smartschool points clicker script.
 
-Discord: [server](https://discord.gg/gSKS727WHa) · Portfolio: [link](https://codevictorini.github.io/portfolio/)
+## Contact
 
----
-
-If you want to reach me, Discord is the fastest.
+You can find me on [Discord](https://discord.gg/gSKS727WHa) or check my [portfolio](https://codevictorini.github.io/portfolio/).
