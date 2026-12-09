@@ -1,14 +1,12 @@
-<div align="center">
-
+<p align="center">
   <img src="./banner.png" alt="Victorini's Work" width="100%" />
+</p>
 
-  # Hi, I'm Victorini
+# Hi, I'm Victorini
 
-  **JavaScript & HTML Developer · Web Applications · Browser Extensions & Tools**
+**JavaScript & HTML Developer · Web Applications · Browser Extensions & Tools**
 
-  [Portfolio](https://codevictorini.github.io/portfolio/) · [Discord](https://discord.gg/gSKS727WHa)
-
-</div>
+[Portfolio](https://codevictorini.github.io/portfolio/) · [Discord](https://discord.gg/gSKS727WHa)
 
 ## About
 
