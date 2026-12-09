@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="Victorini's Work" width="100%" />
+  <img src="./banner.png" alt="Victorini's Work" width="550" />
 </p>
 
 # Hi, I'm Victorini
