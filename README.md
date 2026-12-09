@@ -2,19 +2,38 @@
   <img src="./banner.png" alt="Victorini's Work" width="550" />
 </p>
 
-# Hi, I'm Victorini
+<h1 align="center">Hi, I'm Victorini</h1>
 
-**JavaScript & HTML Developer · Web Applications · Browser Extensions & Tools**
+<p align="center">
+  JavaScript &amp; HTML Developer · Web &amp; Browser Tools
+</p>
 
-[Portfolio](https://codevictorini.github.io/portfolio/) · [Discord](https://discord.gg/gSKS727WHa)
+<p align="center">
+  <a href="https://codevictorini.github.io/portfolio/">Portfolio</a> ·
+  <a href="https://discord.gg/gSKS727WHa">Discord</a> ·
+  <a href="https://github.com/codevictorini?tab=repositories">Repositories</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+</p>
+
+---
 
 ## About
 
-I build clean web experiences, practical browser extensions, and custom JavaScript tools with a focus on simplicity and sharp design.
+I build web pages, browser scripts, and small tools mostly in JavaScript and HTML. Some are experiments, some are things I actually use myself.
 
-## Featured Projects
+## Projects
 
-* **[Samurai Ad Blocker](https://codevictorini.github.io/Samurai-ad-blocker/)** — Lightweight browser ad-blocking tool built with JavaScript.
-* **[Portfolio](https://codevictorini.github.io/portfolio/)** — Personal showcase of my web development projects and work.
-* **[YalsifyWeb](https://github.com/codevictorini/yalsifyweb)** — Web project built with JavaScript.
-* **[Smartschool Tools](https://github.com/codevictorini/Smartschool-Mod)** — Custom JavaScript enhancements and utilities.
+* **[Samurai Ad Blocker](https://codevictorini.github.io/Samurai-ad-blocker/)** — Ad blocker project ([repo](https://github.com/codevictorini/Samurai-ad-blocker)).
+* **[Portfolio](https://codevictorini.github.io/portfolio/)** — My portfolio site ([repo](https://github.com/codevictorini/portfolio)).
+* **[yalsifyweb](https://github.com/codevictorini/yalsifyweb)** — JavaScript web project.
+* **[Smartschool-Mod](https://github.com/codevictorini/Smartschool-Mod)** — Mod/script for Smartschool.
+* **[Smartschool-puntenklikker](https://github.com/codevictorini/Smartschool-puntenklikker)** — Smartschool points clicker script.
+
+## Contact
+
+You can find me on [Discord](https://discord.gg/gSKS727WHa) or check my [portfolio](https://codevictorini.github.io/portfolio/).
