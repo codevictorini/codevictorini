@@ -4,12 +4,19 @@
 
   # Hi, I'm Victorini
 
-  **Web & Software Developer · [Jouw Talen/Tools]**
+  **JavaScript & HTML Developer · Web Applications · Browser Extensions & Tools**
 
-  [Website](https://jouw-website.nl) · [LinkedIn](https://linkedin.com/in/jouw-profiel)
+  [Portfolio](https://codevictorini.github.io/portfolio/) · [Discord](https://discord.gg/gSKS727WHa)
 
 </div>
 
 ## About
 
-Ik bouw [webapplicaties / tools / designs] met oog voor detail en een strakke afwerking.
+I build clean web experiences, practical browser extensions, and custom JavaScript tools with a focus on simplicity and sharp design.
+
+## Featured Projects
+
+* **[Samurai Ad Blocker](https://codevictorini.github.io/Samurai-ad-blocker/)** — Lightweight browser ad-blocking tool built with JavaScript.
+* **[Portfolio](https://codevictorini.github.io/portfolio/)** — Personal showcase of my web development projects and work.
+* **[YalsifyWeb](https://github.com/codevictorini/yalsifyweb)** — Web project built with JavaScript.
+* **[Smartschool Tools](https://github.com/codevictorini/Smartschool-Mod)** — Custom JavaScript enhancements and utilities.
