@@ -39,7 +39,7 @@ I build web pages, browser scripts, and small tools mostly in JavaScript and HTM
 * **[yalsifyweb](https://github.com/codevictorini/yalsifyweb)** — JavaScript web project.
 * **[Smartschool-Mod](https://github.com/codevictorini/Smartschool-Mod)** — Mod/script for Smartschool.
 * **[Smartschool-puntenklikker](https://github.com/codevictorini/Smartschool-puntenklikker)** — Smartschool points clicker script.
-* **[smartschool-yalsify](url komt later)** - smartschool extension with tools like a calulator, minigames, gridvieuw, much more
+* **[smartschool-yalsify]([url komt later](https://github.com/codevictorini/smartschool-yalsify.git))** - smartschool extension with tools like a calulator, minigames, gridvieuw and much more
 
 ## Contact
 
