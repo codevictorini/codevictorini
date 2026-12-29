@@ -103,15 +103,37 @@
   </a>
 </p>
 
-<h2>Reddit Stats</h2>
+<h2>Reddit</h2>
 
-<p align="center">
-  <img
-    src="https://reddit-profile-readme.vercel.app/api?username=victorini-code&theme=dark"
-    alt="Reddit Karma Stats"
-    width="500"
-  >
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="500">
+      <img
+        src="https://www.redditstatic.com/desktop2x/img/favicon/android-icon-192x192.png"
+        alt="Reddit"
+        width="80"
+      >
+
+      <h3>u/victorini-code</h3>
+
+      <p>Reddit profile and community activity</p>
+
+      <a href="https://www.reddit.com/user/victorini-code/">
+        <img
+          src="https://img.shields.io/badge/View_Reddit_Profile-FF4500?style=for-the-badge&logo=reddit&logoColor=white"
+          alt="View Reddit Profile"
+        >
+      </a>
+
+      <br><br>
+
+      <img
+        src="https://img.shields.io/badge/Karma-Check_on_Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white"
+        alt="Reddit Karma"
+      >
+    </td>
+  </tr>
+</table>
 
 <h2>Discord Status</h2>
 
