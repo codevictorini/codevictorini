@@ -88,17 +88,24 @@
 <h2>Roblox</h2>
 
 <p align="center">
+  <img
+    src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4206D8E92A7D1E4F0C2F3A5F0A90A8B9-Png/150/150/AvatarHeadshot/Webp/noFilter"
+    alt="Roblox"
+    width="100"
+  >
+</p>
+
+<h3 align="center">victorerauw13</h3>
+
+<p align="center">
+  Roblox profile and games
+</p>
+
+<p align="center">
   <a href="https://www.roblox.com/users/profile?username=victorerauw13">
     <img
-      src="https://img.shields.io/badge/View_My_Profile-victorerauw13-E2231A?style=for-the-badge&logo=roblox&logoColor=white"
-      alt="Roblox Profile"
-    >
-  </a>
-
-  <a href="https://www.roblox.com/users/profile?username=victorerauw13#!/creations">
-    <img
-      src="https://img.shields.io/badge/My_Creations-Roblox-E2231A?style=for-the-badge&logo=roblox&logoColor=white"
-      alt="Roblox Creations"
+      src="https://img.shields.io/badge/View_Roblox_Profile-victorerauw13-E2231A?style=for-the-badge&logo=roblox&logoColor=white"
+      alt="View Roblox Profile"
     >
   </a>
 </p>
