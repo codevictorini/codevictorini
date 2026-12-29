@@ -65,12 +65,14 @@
   about web development.
 </p>
 
+<hr>
+
 <h2>GitHub Stats</h2>
 
 <p align="center">
   <img
     src="https://github-readme-stats.vercel.app/api?username=codevictorini&show_icons=true&theme=github_dark&hide_border=true"
-    alt="GitHub Stats"
+    alt="Victorini's GitHub Stats"
     width="480"
   >
 </p>
@@ -78,7 +80,7 @@
 <p align="center">
   <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=codevictorini&layout=compact&theme=github_dark&hide_border=true"
-    alt="Most Used Languages"
+    alt="Victorini's Most Used Languages"
     width="380"
   >
 </p>
@@ -86,19 +88,23 @@
 <p align="center">
   <img
     src="https://github-readme-streak-stats.herokuapp.com/?user=codevictorini&theme=github-dark-blue&hide_border=true"
-    alt="GitHub Streak"
+    alt="Victorini's GitHub Streak"
     width="480"
   >
 </p>
 
+<hr>
+
 <h2>Hackatime Stats</h2>
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.hackclub.dev/api/wakatime?username=YOUR_HACKATIME_USERNAME&layout=compact&theme=github_dark&hide_border=true&custom_title=Hackatime%20Stats"
-    alt="Hackatime Stats"
-    width="480"
-  >
+  <a href="https://hackati.me/victorini">
+    <img
+      src="https://github-readme-stats.hackclub.dev/api/wakatime?username=victorini&layout=compact&theme=github_dark&hide_border=true&custom_title=Hackatime%20Stats"
+      alt="Victorini's Hackatime Stats"
+      width="480"
+    >
+  </a>
 </p>
 
 <hr>
@@ -108,7 +114,7 @@
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31erkcqccg6itjk274ht2vavplwa&redirect=true">
     <img
-      src="https://spotify-github-profile.kittinanx.com/api/view?uid=31erkcqccg6itjk274ht2vavplwa&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false"
+      src="https://spotify-github-profile.kittinanx.com/api/view?uid=31erkcq6itjk274ht2vavplwa&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false"
       alt="Spotify Now Playing"
     >
   </a>
@@ -120,13 +126,13 @@
 
 <p align="center">
   <a href="https://discord.gg/gSKS727WHa">
-    <img src="https://img.shields.io/badge/Join_My_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
+    <img src="https://img.shields.io/badge/Join_My_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join My Discord">
   </a>
   <a href="https://codevictorini.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Visit_My_Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
+    <img src="https://img.shields.io/badge/Visit_My_Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit My Portfolio">
   </a>
   <a href="https://github.com/codevictorini">
-    <img src="https://img.shields.io/badge/Visit_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+    <img src="https://img.shields.io/badge/Visit_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit My GitHub">
   </a>
 </p>
 
