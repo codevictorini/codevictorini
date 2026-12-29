@@ -1,161 +1,109 @@
 <p align="center">
-  <img
-    src="./banner.png"
-    alt="Victorini's Work"
-    width="900"
-    style="display: block; border: 0;"
-  />
+  <img src="./banner.png" alt="Victorini's Work" width="900">
 </p>
 
-<h1 align="center">Hi, I'm Victorini</h1>
+<h1 align="center">Hey, I'm Victorini</h1>
 
 <p align="center">
-  HTML, CSS &amp; JavaScript Developer · Web &amp; Browser Tools
+  HTML, CSS &amp; JavaScript Developer · Web Developer · Browser Tools
 </p>
 
 <p align="center">
-  <a href="https://codevictorini.github.io/portfolio/" style="text-decoration: none;">
-    <img
-      src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white"
-      alt="Portfolio"
-      style="display: inline-block; border: 0;"
-    />
-  </a>
-  <a href="https://discord.gg/gSKS727WHa" style="text-decoration: none;">
-    <img
-      src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"
-      alt="Discord"
-      style="display: inline-block; border: 0;"
-    />
-  </a>
-  <a href="https://github.com/codevictorini?tab=repositories" style="text-decoration: none;">
-    <img
-      src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="Repositories"
-      style="display: inline-block; border: 0;"
-    />
-  </a>
+  I build websites, browser tools and small web projects using HTML, CSS and JavaScript.
 </p>
 
-<br>
+<hr>
+
+<h2>Languages &amp; Tools</h2>
 
 <p align="center">
-  <strong>Languages &amp; Tools</strong>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Zed-084CCF?style=for-the-badge&logo=zedindustries&logoColor=white" alt="Zed">
 </p>
+
+<h2>Operating System</h2>
 
 <p align="center">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" style="text-decoration: none;">
-    <img
-      src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"
-      alt="HTML5"
-      style="display: inline-block; border: 0;"
-    />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" style="text-decoration: none;">
-    <img
-      src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"
-      alt="CSS3"
-      style="display: inline-block; border: 0;"
-    />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" style="text-decoration: none;">
-    <img
-      src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"
-      alt="JavaScript"
-      style="display: inline-block; border: 0;"
-    />
-  </a>
-  <a href="https://zed.dev/" style="text-decoration: none;">
-    <img
-      src="https://img.shields.io/badge/Zed-084CCF?style=for-the-badge&logo=zedindustries&logoColor=white"
-      alt="Zed"
-      style="display: inline-block; border: 0;"
-    />
-  </a>
+  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux">
 </p>
 
-<br>
+<h2>What I Do</h2>
 
 <p align="center">
-  <strong>What I Do</strong>
+  <img src="https://img.shields.io/badge/Web_Development-2496ED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web Development">
+  <img src="https://img.shields.io/badge/Browser_Tools-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Browser Tools">
+  <img src="https://img.shields.io/badge/Responsive_Design-8A2BE2?style=for-the-badge&logo=css3&logoColor=white" alt="Responsive Design">
+  <img src="https://img.shields.io/badge/Frontend_Projects-61DAFB?style=for-the-badge&logo=javascript&logoColor=black" alt="Frontend Projects">
 </p>
+
+<hr>
+
+<h2>About Me</h2>
+
+<p>
+  I'm Victorini, a developer who enjoys creating websites, browser tools and
+  small web projects. I mainly work with HTML, CSS and JavaScript, and I use
+  Zed as my code editor.
+</p>
+
+<p>
+  I like experimenting with new ideas, improving my projects and learning more
+  about web development.
+</p>
+
+<h2>My Work</h2>
+
+<p align="center">
+  <a href="https://codevictorini.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/View_My_Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
+  </a>
+  <a href="https://github.com/codevictorini?tab=repositories">
+    <img src="https://img.shields.io/badge/View_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories">
+  </a>
+</p>
+
+<hr>
+
+<h2>GitHub Stats</h2>
 
 <p align="center">
   <img
-    src="https://img.shields.io/badge/Web_Development-2496ED?style=for-the-badge&logo=googlechrome&logoColor=white"
-    alt="Web Development"
-    style="display: inline-block; border: 0;"
+    src="https://github-readme-stats.vercel.app/api?username=codevictorini&show_icons=true&theme=github_dark&hide_border=true&count_private=true"
+    alt="Victorini's GitHub Stats"
+    height="170"
   />
   <img
-    src="https://img.shields.io/badge/Browser_Tools-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white"
-    alt="Browser Tools"
-    style="display: inline-block; border: 0;"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=codevictorini&layout=compact&theme=github_dark&hide_border=true"
+    alt="Victorini's Most Used Languages"
+    height="170"
   />
-  <img
-    src="https://img.shields.io/badge/Responsive_Design-8A2BE2?style=for-the-badge&logo=css3&logoColor=white"
-    alt="Responsive Design"
-    style="display: inline-block; border: 0;"
-  />
-</p>
-
-<br>
-
-<p align="center">
-  <strong>About Me</strong>
-</p>
-
-<p align="center">
-  I create websites, browser tools, and small web projects using HTML, CSS,
-  and JavaScript. I use Zed as my code editor and enjoy experimenting with
-  new ideas for the web.
-</p>
-
-<br>
-
-<p align="center">
-  <strong>Operating System</strong>
 </p>
 
 <p align="center">
   <img
-    src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white"
-    alt="Arch Linux"
-    style="display: inline-block; border: 0;"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=codevictorini&theme=github-dark-blue&hide_border=true"
+    alt="Victorini's GitHub Streak"
   />
 </p>
 
-<br>
+<hr>
+
+<h2>Contact</h2>
 
 <p align="center">
-  <strong>Contact Me</strong>
-</p>
-
-<p align="center">
-  <a href="https://discord.gg/gSKS727WHa" style="text-decoration: none;">
-    <img
-      src="https://img.shields.io/badge/Join_my_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"
-      alt="Join my Discord"
-      style="display: inline-block; border: 0;"
-    />
+  <a href="https://discord.gg/gSKS727WHa">
+    <img src="https://img.shields.io/badge/Join_My_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
   </a>
-  <a href="https://codevictorini.github.io/portfolio/" style="text-decoration: none;">
-    <img
-      src="https://img.shields.io/badge/View_my_Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white"
-      alt="View my Portfolio"
-      style="display: inline-block; border: 0;"
-    />
+  <a href="https://codevictorini.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/Visit_My_Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
   </a>
-  <a href="https://github.com/codevictorini" style="text-decoration: none;">
-    <img
-      src="https://img.shields.io/badge/Visit_my_GitHub-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="Visit my GitHub"
-      style="display: inline-block; border: 0;"
-    />
+  <a href="https://github.com/codevictorini">
+    <img src="https://img.shields.io/badge/Visit_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
 
-<br>
-
 <p align="center">
-  Thanks for visiting my profile!
+  <i>Building ideas for the web, one project at a time.</i>
 </p>
