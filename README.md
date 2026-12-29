@@ -88,13 +88,11 @@
 <h2>Discord Status</h2>
 
 <p align="center">
-  <a href="https://discord.com/users/1538153941320339557">
-    <img
-      src="https://lanyard.cnrad.dev/api/1538153941320339557?theme=dark&bg=0d1117&animated=true&hideDiscrim=true&borderRadius=12px"
-      alt="Victorini's Discord Status"
-      width="500"
-    >
-  </a>
+  <img
+    src="https://lanyard.cnrad.dev/api/1538153941320339557?theme=dark&bg=0d1117&animated=true&hideDiscrim=true&hideStatus=false&hideActivity=false&hideSpotify=false&showDisplayName=true&borderRadius=12px"
+    alt="Victorini's Discord Status"
+    width="500"
+  >
 </p>
 
 <h2>Hackatime Stats</h2>
