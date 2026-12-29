@@ -97,17 +97,17 @@
 
 <h2>Hackatime Stats</h2>
 
-<p align="center">
-  <a href="https://hackati.me/victorini">
-    <img
-      src="https://github-readme-stats.vercel.app/api/wakatime?username=victorini&api_domain=hackatime.hackclub.com&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&custom_title=Hackatime%20Stats&layout=compact"
-      alt="Victorini's Hackatime Stats"
-      width="480"
-    >
-  </a>
-</p>
-
 <hr>
+
+<h2>Hackatime Stats</h2>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/wakatime?username=victorini&api_domain=hackatime.hackclub.com&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&custom_title=Hackatime%20Stats&layout=compact"
+    alt="Victorini's Hackatime Stats"
+    width="480"
+  >
+</p>
 
 <h2>Now Playing</h2>
 
