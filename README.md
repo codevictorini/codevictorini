@@ -85,6 +85,24 @@
   >
 </p>
 
+<h2>Roblox</h2>
+
+<p align="center">
+  <a href="https://www.roblox.com/users/profile?username=victorerauw13">
+    <img
+      src="https://img.shields.io/badge/View_My_Profile-victorerauw13-E2231A?style=for-the-badge&logo=roblox&logoColor=white"
+      alt="Roblox Profile"
+    >
+  </a>
+
+  <a href="https://www.roblox.com/users/profile?username=victorerauw13#!/creations">
+    <img
+      src="https://img.shields.io/badge/My_Creations-Roblox-E2231A?style=for-the-badge&logo=roblox&logoColor=white"
+      alt="Roblox Creations"
+    >
+  </a>
+</p>
+
 <h2>Discord Status</h2>
 
 <p align="center">
