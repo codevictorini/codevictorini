@@ -100,7 +100,7 @@
 <p align="center">
   <a href="https://hackati.me/victorini">
     <img
-      src="https://github-readme-stats.hackclub.dev/api/wakatime?username=victorini&layout=compact&theme=github_dark&hide_border=true&custom_title=Hackatime%20Stats"
+      src="https://github-readme-stats.vercel.app/api/wakatime?username=victorini&api_domain=hackatime.hackclub.com&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&custom_title=Hackatime%20Stats&layout=compact"
       alt="Victorini's Hackatime Stats"
       width="480"
     >
@@ -114,7 +114,7 @@
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31erkcqccg6itjk274ht2vavplwa&redirect=true">
     <img
-      src="https://spotify-github-profile.kittinanx.com/api/view?uid=31erkcq6itjk274ht2vavplwa&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false"
+      src="https://spotify-github-profile.kittinanx.com/api/view?uid=31erkcqccg6itjk274ht2vavplwa&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false"
       alt="Spotify Now Playing"
     >
   </a>
