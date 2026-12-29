@@ -85,12 +85,29 @@
   >
 </p>
 
+<h2>Roblox</h2>
+
 <p align="center">
   <img
     src="./roblox-avatar.png"
     alt="Victorini's Roblox Avatar"
-    width="260"
+    width="220"
   >
+</p>
+
+<h3 align="center">victorerauw13</h3>
+
+<p align="center">
+  Roblox player and game explorer
+</p>
+
+<p align="center">
+  <a href="https://www.roblox.com/users/7848462313/profile">
+    <img
+      src="https://img.shields.io/badge/View_Roblox_Profile-victorerauw13-E2231A?style=for-the-badge&logo=roblox&logoColor=white"
+      alt="View Roblox Profile"
+    >
+  </a>
 </p>
 
 <h2>Reddit</h2>
