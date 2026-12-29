@@ -105,37 +105,35 @@
 
 <h2>Reddit</h2>
 
-<table align="center">
-  <tr>
-    <td align="center" width="500">
-      <img
-        src="https://www.redditstatic.com/desktop2x/img/favicon/android-icon-192x192.png"
-        alt="Reddit"
-        width="80"
-      >
+<p align="center">
+  <img
+    src="https://www.redditstatic.com/desktop2x/img/favicon/android-icon-192x192.png"
+    alt="Reddit"
+    width="80"
+  >
+</p>
 
-      <h3>u/victorini-code</h3>
+<h3 align="center">u/victorini-code</h3>
 
-      <p>Reddit profile and community activity</p>
+<p align="center">
+  Reddit profile and community activity
+</p>
 
-      <p>
-        <a href="https://www.reddit.com/user/victorini-code/">
-          <img
-            src="https://img.shields.io/badge/View_Reddit_Profile-FF4500?style=for-the-badge&logo=reddit&logoColor=white"
-            alt="View Reddit Profile"
-          >
-        </a>
-      </p>
+<p align="center">
+  <a href="https://www.reddit.com/user/victorini-code/">
+    <img
+      src="https://img.shields.io/badge/View_Reddit_Profile-FF4500?style=for-the-badge&logo=reddit&logoColor=white"
+      alt="View Reddit Profile"
+    >
+  </a>
+</p>
 
-      <p>
-        <img
-          src="https://img.shields.io/reddit/user-karma/combined/victorini-code?style=for-the-badge&logo=reddit&logoColor=white&color=FF4500"
-          alt="Reddit Karma"
-        >
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img
+    src="https://img.shields.io/reddit/user-karma/combined/victorini-code?style=for-the-badge&logo=reddit&logoColor=white&color=FF4500"
+    alt="Reddit Karma"
+  >
+</p>
 
 <h2>Discord Status</h2>
 
