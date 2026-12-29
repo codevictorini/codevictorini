@@ -118,19 +118,21 @@
 
       <p>Reddit profile and community activity</p>
 
-      <a href="https://www.reddit.com/user/victorini-code/">
+      <p>
+        <a href="https://www.reddit.com/user/victorini-code/">
+          <img
+            src="https://img.shields.io/badge/View_Reddit_Profile-FF4500?style=for-the-badge&logo=reddit&logoColor=white"
+            alt="View Reddit Profile"
+          >
+        </a>
+      </p>
+
+      <p>
         <img
-          src="https://img.shields.io/badge/View_Reddit_Profile-FF4500?style=for-the-badge&logo=reddit&logoColor=white"
-          alt="View Reddit Profile"
+          src="https://img.shields.io/reddit/user-karma/combined/victorini-code?style=for-the-badge&logo=reddit&logoColor=white&color=FF4500"
+          alt="Reddit Karma"
         >
-      </a>
-
-      <br><br>
-
-      <img
-        src="https://img.shields.io/badge/Karma-Check_on_Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white"
-        alt="Reddit Karma"
-      >
+      </p>
     </td>
   </tr>
 </table>
