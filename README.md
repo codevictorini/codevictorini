@@ -103,15 +103,14 @@
   </a>
 </p>
 
-<h2>Reddit</h2>
+<h2>Reddit Stats</h2>
 
 <p align="center">
-  <a href="https://www.reddit.com/user/victorini-code/">
-    <img
-      src="https://img.shields.io/badge/Reddit-u%2Fvictorini--code-FF4500?style=for-the-badge&logo=reddit&logoColor=white"
-      alt="Reddit profile"
-    >
-  </a>
+  <img
+    src="https://reddit-profile-readme.vercel.app/api?username=victorini-code&theme=dark"
+    alt="Reddit Karma Stats"
+    width="500"
+  >
 </p>
 
 <h2>Discord Status</h2>
