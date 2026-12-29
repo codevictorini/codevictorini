@@ -97,15 +97,11 @@
 
 <h2>Hackatime Stats</h2>
 
-<hr>
-
-<h2>Hackatime Stats</h2>
-
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/wakatime?username=victorini&api_domain=hackatime.hackclub.com&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&custom_title=Hackatime%20Stats&layout=compact"
+    src="https://hackatime.hackclub.com/@victorini/og.png"
     alt="Victorini's Hackatime Stats"
-    width="480"
+    width="700"
   >
 </p>
 
