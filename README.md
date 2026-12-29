@@ -65,38 +65,39 @@
   about web development.
 </p>
 
-<h2>My Work</h2>
-
-<p align="center">
-  <a href="https://codevictorini.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/View_My_Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
-  </a>
-  <a href="https://github.com/codevictorini?tab=repositories">
-    <img src="https://img.shields.io/badge/View_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories">
-  </a>
-</p>
-
-<hr>
-
 <h2>GitHub Stats</h2>
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=codevictorini&show_icons=true&theme=github_dark&hide_border=true&count_private=true"
-    alt="Victorini's GitHub Stats"
-    height="170"
+    src="https://github-readme-stats.vercel.app/api?username=codevictorini&show_icons=true&theme=github_dark&hide_border=true"
+    alt="GitHub Stats"
+    width="480"
   >
+</p>
+
+<p align="center">
   <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=codevictorini&layout=compact&theme=github_dark&hide_border=true"
-    alt="Victorini's Most Used Languages"
-    height="170"
+    alt="Most Used Languages"
+    width="380"
   >
 </p>
 
 <p align="center">
   <img
     src="https://github-readme-streak-stats.herokuapp.com/?user=codevictorini&theme=github-dark-blue&hide_border=true"
-    alt="Victorini's GitHub Streak"
+    alt="GitHub Streak"
+    width="480"
+  >
+</p>
+
+<h2>Hackatime Stats</h2>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.hackclub.dev/api/wakatime?username=YOUR_HACKATIME_USERNAME&layout=compact&theme=github_dark&hide_border=true&custom_title=Hackatime%20Stats"
+    alt="Hackatime Stats"
+    width="480"
   >
 </p>
 
