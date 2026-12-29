@@ -35,31 +35,39 @@
 
 <h2 align="center">Languages &amp; Tools</h2>
 
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"
-    alt="HTML5"
-  />
+<div align="center">
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+    <img
+      src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"
+      alt="HTML5"
+    />
+  </a>
 
-  <img
-    src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"
-    alt="CSS3"
-  />
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+    <img
+      src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"
+      alt="CSS3"
+    />
+  </a>
 
-  <img
-    src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"
-    alt="JavaScript"
-  />
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+    <img
+      src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"
+      alt="JavaScript"
+    />
+  </a>
 
-  <img
-    src="https://img.shields.io/badge/Zed-084CCF?style=for-the-badge&logo=zedindustries&logoColor=white"
-    alt="Zed Code Editor"
-  />
-</p>
+  <a href="https://zed.dev/">
+    <img
+      src="https://img.shields.io/badge/Zed-084CCF?style=for-the-badge&logo=zedindustries&logoColor=white"
+      alt="Zed"
+    />
+  </a>
+</div>
 
 <h2 align="center">What I Do</h2>
 
-<p align="center">
+<div align="center">
   <img
     src="https://img.shields.io/badge/Web_Development-2496ED?style=for-the-badge&logo=googlechrome&logoColor=white"
     alt="Web Development"
@@ -74,12 +82,7 @@
     src="https://img.shields.io/badge/Responsive_Design-8A2BE2?style=for-the-badge&logo=css3&logoColor=white"
     alt="Responsive Design"
   />
-
-  <img
-    src="https://img.shields.io/badge/Frontend_Projects-61DAFB?style=for-the-badge&logo=react&logoColor=black"
-    alt="Frontend Projects"
-  />
-</p>
+</div>
 
 <h2 align="center">About Me</h2>
 
