@@ -32,15 +32,9 @@
 
 I build web pages, browser scripts, and small tools mostly in JavaScript and HTML. Some are experiments, some are things I actually use myself.
 
-## Projects
-
-* **[Samurai Ad Blocker](https://codevictorini.github.io/Samurai-ad-blocker/)** — Ad blocker project ([repo](https://github.com/codevictorini/Samurai-ad-blocker)).
-* **[Portfolio](https://codevictorini.github.io/portfolio/)** — My portfolio site ([repo](https://github.com/codevictorini/portfolio)).
-* **[yalsifyweb](https://github.com/codevictorini/yalsifyweb)** — JavaScript web project.
-* **[Smartschool-Mod](https://github.com/codevictorini/Smartschool-Mod)** — Mod/script for Smartschool.
-* **[Smartschool-puntenklikker](https://github.com/codevictorini/Smartschool-puntenklikker)** — Smartschool points clicker script.
-* **[smartschool-yalsify](https://github.com/codevictorini/smartschool-yalsify.git)** - smartschool extension with tools like a calulator, minigames, gridvieuw and much more
-
 ## Contact
-
-You can find me on [Discord](https://discord.gg/gSKS727WHa) or check my [portfolio](https://codevictorini.github.io/portfolio/).
+<p align="center">
+  <a href="#">
+    <img src="![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)">
+  </a>
+</p>
