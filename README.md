@@ -12,6 +12,18 @@
   I build websites, browser tools and small web projects using HTML, CSS and JavaScript.
 </p>
 
+<p align="center">
+  <a href="https://codevictorini.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
+  </a>
+  <a href="https://discord.gg/gSKS727WHa">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
+  </a>
+  <a href="https://github.com/codevictorini?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories">
+  </a>
+</p>
+
 <hr>
 
 <h2>Languages &amp; Tools</h2>
@@ -73,19 +85,32 @@
     src="https://github-readme-stats.vercel.app/api?username=codevictorini&show_icons=true&theme=github_dark&hide_border=true&count_private=true"
     alt="Victorini's GitHub Stats"
     height="170"
-  />
+  >
   <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=codevictorini&layout=compact&theme=github_dark&hide_border=true"
     alt="Victorini's Most Used Languages"
     height="170"
-  />
+  >
 </p>
 
 <p align="center">
   <img
     src="https://github-readme-streak-stats.herokuapp.com/?user=codevictorini&theme=github-dark-blue&hide_border=true"
     alt="Victorini's GitHub Streak"
-  />
+  >
+</p>
+
+<hr>
+
+<h2>Now Playing</h2>
+
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31erkcqccg6itjk274ht2vavplwa&redirect=true">
+    <img
+      src="https://spotify-github-profile.kittinanx.com/api/view?uid=31erkcqccg6itjk274ht2vavplwa&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false"
+      alt="Spotify Now Playing"
+    >
+  </a>
 </p>
 
 <hr>
