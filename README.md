@@ -72,7 +72,6 @@
 <p align="center">
   <img
     src="https://github-readme-stats.vercel.app/api?username=codevictorini&show_icons=true&theme=github_dark&hide_border=true"
-    alt="Victorini's GitHub Stats"
     width="480"
   >
 </p>
@@ -80,7 +79,6 @@
 <p align="center">
   <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=codevictorini&layout=compact&theme=github_dark&hide_border=true"
-    alt="Victorini's Most Used Languages"
     width="380"
   >
 </p>
@@ -88,12 +86,9 @@
 <p align="center">
   <img
     src="https://github-readme-streak-stats.herokuapp.com/?user=codevictorini&theme=github-dark-blue&hide_border=true"
-    alt="Victorini's GitHub Streak"
     width="480"
   >
 </p>
-
-<hr>
 
 <h2>Hackatime Stats</h2>
 
