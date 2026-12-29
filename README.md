@@ -71,21 +71,16 @@
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=codevictorini&show_icons=true&theme=github_dark&hide_border=true"
-    width="480"
-  >
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=codevictorini&layout=compact&theme=github_dark&hide_border=true"
-    width="380"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=codevictorini&theme=github_dark"
+    alt="Victorini's GitHub Profile Summary"
+    width="850"
   >
 </p>
 
 <p align="center">
   <img
     src="https://github-readme-streak-stats.herokuapp.com/?user=codevictorini&theme=github-dark-blue&hide_border=true"
+    alt="Victorini's GitHub Streak"
     width="480"
   >
 </p>
